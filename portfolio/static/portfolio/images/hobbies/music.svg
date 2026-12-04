@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Listening to Music editorial illustration">
+  <defs>
+    <linearGradient id="bg-mu" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2F8FC"/>
+      <stop offset="50%" stop-color="#DDEEF9"/>
+      <stop offset="100%" stop-color="#BFDDF3"/>
+    </linearGradient>
+    <linearGradient id="band-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#172B4D"/>
+      <stop offset="50%" stop-color="#39608F"/>
+      <stop offset="100%" stop-color="#172B4D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-mu)"/>
+  <!-- Subtle concentric acoustic rings -->
+  <circle cx="400" cy="310" r="245" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.7"/>
+  <circle cx="400" cy="310" r="190" fill="none" stroke="#5B89B5" stroke-width="1.5" stroke-opacity="0.22"/>
+  <!-- Minimalist soundwave equalizer bars in background -->
+  <g fill="#5B89B5" fill-opacity="0.24">
+    <rect x="112" y="285" width="10" height="50" rx="5"/>
+    <rect x="134" y="255" width="10" height="110" rx="5"/>
+    <rect x="156" y="275" width="10" height="70" rx="5"/>
+    <rect x="178" y="235" width="10" height="150" rx="5"/>
+    <rect x="612" y="235" width="10" height="150" rx="5"/>
+    <rect x="634" y="275" width="10" height="70" rx="5"/>
+    <rect x="656" y="255" width="10" height="110" rx="5"/>
+    <rect x="678" y="285" width="10" height="50" rx="5"/>
+  </g>
+  <!-- Soft drop shadow -->
+  <ellipse cx="400" cy="480" rx="150" ry="18" fill="#172B4D" fill-opacity="0.14"/>
+  <!-- Sleek Over-Ear Studio Headphones -->
+  <g transform="translate(400 300)">
+    <!-- Headband outer arc -->
+    <path d="M-136 28 C-136 -115 -88 -178 0 -178 C88 -178 136 -115 136 28" fill="none" stroke="url(#band-grad)" stroke-width="24" stroke-linecap="round"/>
+    <!-- Headband inner cushion highlight -->
+    <path d="M-108 -58 C-86 -130 -48 -158 0 -158 C48 -158 86 -130 108 -58" fill="none" stroke="#A7D8F0" stroke-width="5" stroke-linecap="round" stroke-opacity="0.8"/>
+    <!-- Left ear cup -->
+    <rect x="-162" y="-12" width="44" height="136" rx="22" fill="#172B4D"/>
+    <rect x="-126" y="0" width="28" height="112" rx="14" fill="#5B89B5"/>
+    <rect x="-152" y="22" width="8" height="68" rx="4" fill="#A7D8F0" fill-opacity="0.65"/>
+    <!-- Right ear cup -->
+    <rect x="118" y="-12" width="44" height="136" rx="22" fill="#172B4D"/>
+    <rect x="98" y="0" width="28" height="112" rx="14" fill="#5B89B5"/>
+    <rect x="144" y="22" width="8" height="68" rx="4" fill="#A7D8F0" fill-opacity="0.65"/>
+    <!-- Center minimalist waveform inside headphones -->
+    <g fill="#172B4D" fill-opacity="0.78">
+      <rect x="-54" y="38" width="8" height="36" rx="4"/>
+      <rect x="-36" y="18" width="8" height="76" rx="4"/>
+      <rect x="-18" y="30" width="8" height="52" rx="4"/>
+      <rect x="0" y="6" width="8" height="100" rx="4" fill="#5B89B5"/>
+      <rect x="18" y="24" width="8" height="64" rx="4"/>
+      <rect x="36" y="36" width="8" height="40" rx="4"/>
+      <rect x="54" y="44" width="8" height="24" rx="4"/>
+    </g>
+  </g>
+</svg>

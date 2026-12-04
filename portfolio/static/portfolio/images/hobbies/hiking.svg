@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Hiking editorial illustration">
+  <defs>
+    <linearGradient id="sky-hk" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E7F4FC"/>
+      <stop offset="55%" stop-color="#A7D8F0"/>
+      <stop offset="100%" stop-color="#7AB3D9"/>
+    </linearGradient>
+    <linearGradient id="mtn-far" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#84B6DA"/>
+      <stop offset="100%" stop-color="#5B89B5"/>
+    </linearGradient>
+    <linearGradient id="mtn-mid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A77A3"/>
+      <stop offset="100%" stop-color="#27466E"/>
+    </linearGradient>
+    <linearGradient id="mtn-near" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E385F"/>
+      <stop offset="100%" stop-color="#11223E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky-hk)"/>
+  <!-- Morning sun & atmospheric halo -->
+  <circle cx="580" cy="148" r="78" fill="#FFFFFF" fill-opacity="0.22"/>
+  <circle cx="580" cy="148" r="46" fill="#FFFFFF" fill-opacity="0.88"/>
+  <!-- Soft minimalist clouds -->
+  <g fill="#FFFFFF" fill-opacity="0.65">
+    <rect x="115" y="112" width="136" height="22" rx="11"/>
+    <rect x="155" y="98" width="76" height="20" rx="10"/>
+    <rect x="430" y="88" width="96" height="16" rx="8" fill-opacity="0.45"/>
+  </g>
+  <!-- Distant mountain range -->
+  <path d="M0 375 L155 245 L290 320 L465 195 L635 305 L800 230 L800 600 L0 600 Z" fill="url(#mtn-far)"/>
+  <!-- Mist layer -->
+  <rect x="0" y="320" width="800" height="75" fill="#E7F4FC" fill-opacity="0.32"/>
+  <!-- Midground mountain ridges -->
+  <path d="M0 420 L200 285 L370 388 L560 270 L725 365 L800 330 L800 600 L0 600 Z" fill="url(#mtn-mid)"/>
+  <!-- Foreground hillside -->
+  <path d="M0 448 Q220 400 410 470 T800 432 L800 600 L0 600 Z" fill="url(#mtn-near)"/>
+  <!-- Winding hiking trail -->
+  <path d="M325 600 C340 535 450 530 435 488 C425 462 375 455 395 438" fill="none" stroke="#A7D8F0" stroke-width="10" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M325 600 C340 535 450 530 435 488 C425 462 375 455 395 438" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="8 10" stroke-linecap="round" stroke-opacity="0.9"/>
+  <!-- Pine silhouettes -->
+  <g fill="#172B4D">
+    <polygon points="105,495 128,415 151,495"/>
+    <polygon points="110,455 128,395 146,455"/>
+    <polygon points="152,510 170,445 188,510"/>
+    <polygon points="650,488 674,408 698,488"/>
+    <polygon points="695,505 714,442 733,505"/>
+  </g>
+</svg>

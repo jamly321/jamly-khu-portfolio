@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Badminton editorial illustration">
+  <defs>
+    <linearGradient id="bg-bm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5FAFD"/>
+      <stop offset="60%" stop-color="#E1F1FB"/>
+      <stop offset="100%" stop-color="#C7E3F5"/>
+    </linearGradient>
+    <linearGradient id="racket-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5B89B5"/>
+      <stop offset="100%" stop-color="#172B4D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-bm)"/>
+  <!-- Subtle architectural court grid -->
+  <line x1="0" y1="430" x2="800" y2="430" stroke="#5B89B5" stroke-width="2" stroke-opacity="0.3"/>
+  <line x1="0" y1="470" x2="800" y2="470" stroke="#FFFFFF" stroke-width="2.5" stroke-opacity="0.8"/>
+  <line x1="150" y1="430" x2="40" y2="600" stroke="#FFFFFF" stroke-width="2.5" stroke-opacity="0.75"/>
+  <line x1="650" y1="430" x2="760" y2="600" stroke="#FFFFFF" stroke-width="2.5" stroke-opacity="0.75"/>
+  <!-- Soft sunbeam circle -->
+  <circle cx="585" cy="155" r="108" fill="#FFFFFF" fill-opacity="0.5"/>
+  <!-- Badminton Racket angled -->
+  <g transform="translate(335 310) rotate(-32)">
+    <!-- Handle -->
+    <rect x="-11" y="168" width="22" height="118" rx="6" fill="#172B4D"/>
+    <path d="M-11 190 L11 200 M-11 215 L11 225 M-11 240 L11 250 M-11 265 L11 275" stroke="#5B89B5" stroke-width="2.2" stroke-opacity="0.7"/>
+    <!-- Shaft -->
+    <rect x="-3.5" y="40" width="7" height="132" fill="#5B89B5"/>
+    <!-- T-joint -->
+    <path d="M-14 44 Q0 58 14 44" fill="none" stroke="#172B4D" stroke-width="7" stroke-linecap="round"/>
+    <!-- Strings -->
+    <clipPath id="racket-clip">
+      <ellipse cx="0" cy="-68" rx="86" ry="112"/>
+    </clipPath>
+    <g clip-path="url(#racket-clip)" stroke="#5B89B5" stroke-width="1.2" stroke-opacity="0.55">
+      <line x1="-60" y1="-190" x2="-60" y2="55"/>
+      <line x1="-40" y1="-190" x2="-40" y2="55"/>
+      <line x1="-20" y1="-190" x2="-20" y2="55"/>
+      <line x1="0" y1="-190" x2="0" y2="55"/>
+      <line x1="20" y1="-190" x2="20" y2="55"/>
+      <line x1="40" y1="-190" x2="40" y2="55"/>
+      <line x1="60" y1="-190" x2="60" y2="55"/>
+      <line x1="-95" y1="-150" x2="95" y2="-150"/>
+      <line x1="-95" y1="-125" x2="95" y2="-125"/>
+      <line x1="-95" y1="-100" x2="95" y2="-100"/>
+      <line x1="-95" y1="-75" x2="95" y2="-75"/>
+      <line x1="-95" y1="-50" x2="95" y2="-50"/>
+      <line x1="-95" y1="-25" x2="95" y2="-25"/>
+      <line x1="-95" y1="0" x2="95" y2="0"/>
+      <line x1="-95" y1="25" x2="95" y2="25"/>
+    </g>
+    <!-- Rim -->
+    <ellipse cx="0" cy="-68" rx="88" ry="114" fill="none" stroke="url(#racket-rim)" stroke-width="11"/>
+    <ellipse cx="0" cy="-68" rx="88" ry="114" fill="none" stroke="#A7D8F0" stroke-width="2" stroke-dasharray="28 160"/>
+  </g>
+  <!-- Shuttlecock in graceful arc -->
+  <path d="M470 295 Q555 215 620 265" fill="none" stroke="#5B89B5" stroke-width="2" stroke-dasharray="6 8" stroke-opacity="0.6"/>
+  <g transform="translate(555 275) rotate(36)">
+    <!-- Feathers -->
+    <path d="M-20 0 L-46 -78 L-16 -72 L0 -84 L16 -72 L46 -78 L20 0 Z" fill="#FFFFFF" stroke="#5B89B5" stroke-width="2"/>
+    <line x1="-12" y1="0" x2="-26" y2="-74" stroke="#A7D8F0" stroke-width="1.8"/>
+    <line x1="0" y1="0" x2="0" y2="-82" stroke="#A7D8F0" stroke-width="1.8"/>
+    <line x1="12" y1="0" x2="26" y2="-74" stroke="#A7D8F0" stroke-width="1.8"/>
+    <path d="M-30 -32 L30 -32" stroke="#5B89B5" stroke-width="2" stroke-opacity="0.6"/>
+    <!-- Cork base -->
+    <path d="M-20 0 L20 0 L18 14 A18 18 0 0 1 -18 14 Z" fill="#172B4D"/>
+    <rect x="-20" y="-4" width="40" height="7" rx="2" fill="#5B89B5"/>
+  </g>
+</svg>

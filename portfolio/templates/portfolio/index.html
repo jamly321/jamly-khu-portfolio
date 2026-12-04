@@ -1,0 +1,614 @@
+{% extends "portfolio/base.html" %}
+{% load static %}
+
+{% block title %}{{ owner.name }} — Personal Portfolio{% endblock %}
+
+{% block content %}
+<!-- Reading Progress Bar -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- Navigation -->
+<header class="site-header" id="top">
+  <div class="container nav-container">
+    <a href="#home" class="brand" aria-label="{{ owner.name }} Home">
+      <span class="brand-monogram">{{ owner.initials }}</span>
+      <span class="brand-text">
+        <span class="brand-name">{{ owner.name }}</span>
+        <span class="brand-sub">Portfolio</span>
+      </span>
+    </a>
+
+    <nav class="primary-nav" aria-label="Primary Navigation">
+      <ul class="nav-list">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#work" class="nav-link" data-section="work">Work</a></li>
+        <li><a href="#toolkit" class="nav-link" data-section="toolkit">Toolkit</a></li>
+        <li><a href="#contact" class="nav-link nav-link--cta" data-section="contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button
+      type="button"
+      class="menu-toggle"
+      id="menuToggle"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="mobileDrawer"
+    >
+      <span class="menu-line"></span>
+      <span class="menu-line"></span>
+      <span class="menu-line"></span>
+    </button>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile Navigation">
+      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#hobbies" class="mobile-nav-link">Hobbies</a>
+      <a href="#work" class="mobile-nav-link">Work</a>
+      <a href="#toolkit" class="mobile-nav-link">Toolkit</a>
+      <a href="#contact" class="mobile-nav-link mobile-nav-link--accent">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero section" id="home">
+    <div class="hero-backdrop" aria-hidden="true">
+      <div class="hero-grid-pattern"></div>
+      <div class="hero-glow hero-glow--top"></div>
+      <div class="hero-glow hero-glow--bottom"></div>
+    </div>
+
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <div class="hero-pill">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span>{{ owner.role }}</span>
+        </div>
+
+        <h1 class="hero-name">
+          <span class="hero-greeting">Hello, I&rsquo;m</span>
+          <span class="hero-name-main">{{ owner.name }}<span class="hero-period">.</span></span>
+        </h1>
+
+        <p class="hero-headline">{{ owner.headline }}</p>
+
+        <p class="hero-statement">{{ owner.hero_statement }}</p>
+
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">
+            <span>Explore My Portfolio</span>
+            <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        </div>
+
+        <div class="hero-meta">
+          <div class="meta-item">
+            <span class="meta-label">Portfolio</span>
+            <span class="meta-value">Student Edition</span>
+          </div>
+          <span class="meta-divider" aria-hidden="true"></span>
+          <div class="meta-item">
+            <span class="meta-label">Focus Areas</span>
+            <span class="meta-value">Design &amp; Web Development</span>
+          </div>
+          <span class="meta-divider" aria-hidden="true"></span>
+          <div class="meta-item">
+            <span class="meta-label">Tools</span>
+            <span class="meta-value">Django &middot; Figma &middot; JS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal reveal-delay-1">
+        <div class="portrait-stage">
+          <div class="portrait-halo" aria-hidden="true"></div>
+          <div class="portrait-frame">
+            <div class="portrait-corner portrait-corner--tl" aria-hidden="true"></div>
+            <div class="portrait-corner portrait-corner--br" aria-hidden="true"></div>
+            <div class="portrait-mat">
+              <div class="portrait-image-wrap">
+                <img
+                  src="{% static owner.portrait_path %}"
+                  alt="Portrait of {{ owner.name }}"
+                  class="portrait-img"
+                  width="520"
+                  height="620"
+                >
+              </div>
+            </div>
+            <div class="portrait-caption">
+              <div>
+                <span class="caption-name">{{ owner.name }}</span>
+                <span class="caption-role">Student &amp; Creative Learner</span>
+              </div>
+              <span class="caption-badge">2026</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container hero-scroll-wrap">
+      <a href="#introduction" class="scroll-cue" aria-label="Scroll to Introduction">
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+        <span class="scroll-cue-text">Scroll to Explore</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ==================== INTRODUCTION SECTION ==================== -->
+  <section class="intro-band" id="introduction" aria-labelledby="intro-heading">
+    <div class="intro-pattern" aria-hidden="true"></div>
+    <div class="container">
+      <div class="intro-inner reveal">
+        <div class="intro-label-col">
+          <span class="section-index">01</span>
+          <h2 class="section-kicker" id="intro-heading">Introduction</h2>
+          <span class="intro-vertical-line" aria-hidden="true"></span>
+        </div>
+        <div class="intro-quote-col">
+          <span class="intro-quote-mark" aria-hidden="true">&ldquo;</span>
+          <blockquote class="editorial-lead">
+            {{ introduction }}
+          </blockquote>
+          <div class="intro-signature">
+            <span class="signature-line" aria-hidden="true"></span>
+            <span class="signature-name">{{ owner.name }}</span>
+            <span class="signature-dot" aria-hidden="true">&middot;</span>
+            <span class="signature-role">Personal Statement</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT ME & MY LIFE AS A STUDENT ==================== -->
+  <section class="section about-section" id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="section-header section-header--split reveal">
+        <div>
+          <div class="section-header-top">
+            <span class="section-index">02</span>
+            <span class="section-kicker">About Me</span>
+          </div>
+          <h2 class="section-title" id="about-heading">{{ about.subtitle }}</h2>
+          <div class="section-rule" aria-hidden="true"></div>
+        </div>
+        <p class="section-intro">
+          Dedicated to steady growth, academic discipline, and turning every challenge into an opportunity to become stronger and more capable.
+        </p>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-story reveal">
+          {% for paragraph in about.paragraphs %}
+          <p class="about-paragraph{% if forloop.first %} about-paragraph--lead{% endif %}">
+            {{ paragraph }}
+          </p>
+          {% endfor %}
+
+          <div class="student-aspiration">
+            <div class="aspiration-header">
+              <span class="aspiration-label">Guiding Mindset</span>
+              <span class="aspiration-line" aria-hidden="true"></span>
+            </div>
+            <p class="aspiration-text">
+              &ldquo;Hard work, determination, and a positive attitude can help me achieve my dreams.&rdquo;
+            </p>
+          </div>
+        </div>
+
+        <div class="pillars-grid reveal reveal-delay-1" aria-label="Student Values">
+          {% for pillar in about.pillars %}
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <span class="pillar-number">{{ pillar.number }}</span>
+              <span class="pillar-dot" aria-hidden="true"></span>
+            </div>
+            <h3 class="pillar-title">{{ pillar.title }}</h3>
+            <p class="pillar-detail">{{ pillar.detail }}</p>
+          </article>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== HOBBIES SECTION ==================== -->
+  <section class="section hobbies-section" id="hobbies" aria-labelledby="hobbies-heading">
+    <div class="container">
+      <div class="section-header section-header--split reveal">
+        <div>
+          <div class="section-header-top">
+            <span class="section-index">03</span>
+            <span class="section-kicker">My Hobbies</span>
+          </div>
+          <h2 class="section-title" id="hobbies-heading">Activities I Enjoy</h2>
+          <div class="section-rule" aria-hidden="true"></div>
+        </div>
+        <p class="section-intro">{{ hobbies_intro }}</p>
+      </div>
+
+      <div class="hobbies-grid">
+        {% for hobby in hobbies %}
+        <article class="hobby-card reveal" style="--stagger: {{ forloop.counter0 }};">
+          <div class="hobby-media">
+            <img
+              src="{% static hobby.image %}"
+              alt="{{ hobby.name }}"
+              class="hobby-img"
+              loading="lazy"
+              width="800"
+              height="600"
+            >
+            <div class="hobby-media-overlay" aria-hidden="true"></div>
+            <span class="hobby-badge">{{ hobby.category }}</span>
+            <span class="hobby-index">0{{ forloop.counter }}</span>
+          </div>
+          <div class="hobby-body">
+            <h3 class="hobby-title">{{ hobby.name }}</h3>
+            <p class="hobby-description">{{ hobby.description }}</p>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROJECT OVERVIEW / WORK SECTION ==================== -->
+  <section class="section work-section" id="work" aria-labelledby="work-heading">
+    <div class="container">
+      <div class="section-header section-header--split reveal">
+        <div>
+          <div class="section-header-top">
+            <span class="section-index">04</span>
+            <span class="section-kicker">Work &amp; Focus</span>
+          </div>
+          <h2 class="section-title" id="work-heading">Project Overview</h2>
+          <div class="section-rule" aria-hidden="true"></div>
+        </div>
+        <p class="section-intro">
+          A curated look at how I apply design thinking and web development fundamentals to build clean, purposeful digital work as a student.
+        </p>
+      </div>
+
+      <div class="projects-list">
+        {% for project in projects %}
+        <article class="project-card reveal" style="--stagger: {{ forloop.counter0 }};">
+          <div class="project-accent-bar" aria-hidden="true"></div>
+          <div class="project-index-col">
+            <span class="project-index">{{ project.index }}</span>
+          </div>
+
+          <div class="project-main-col">
+            <span class="project-tag">{{ project.tag }}</span>
+            <h3 class="project-title">{{ project.title }}</h3>
+            <p class="project-summary">{{ project.summary }}</p>
+
+            <ul class="project-highlights">
+              {% for item in project.highlights %}
+              <li>{{ item }}</li>
+              {% endfor %}
+            </ul>
+          </div>
+
+          <div class="project-stack-col">
+            <span class="stack-heading">Technologies &amp; Craft</span>
+            <div class="stack-tags">
+              {% for tech in project.stack %}
+              <span class="stack-tag">{{ tech }}</span>
+              {% endfor %}
+            </div>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TOOLKIT SECTION ==================== -->
+  <section class="section toolkit-section" id="toolkit" aria-labelledby="toolkit-heading">
+    <div class="container">
+      <div class="section-header section-header--split reveal">
+        <div>
+          <div class="section-header-top">
+            <span class="section-index">05</span>
+            <span class="section-kicker">Skills &amp; Software</span>
+          </div>
+          <h2 class="section-title" id="toolkit-heading">My Toolkit</h2>
+          <div class="section-rule" aria-hidden="true"></div>
+        </div>
+        <p class="section-intro">
+          The creative and technical tools I use to design interfaces, edit visual media, and build responsive web applications.
+        </p>
+      </div>
+
+      <div class="toolkit-categories">
+        <!-- Category 1: Design Tools -->
+        <div class="toolkit-panel reveal">
+          <div class="toolkit-group-header">
+            <div>
+              <span class="toolkit-group-kicker">Visual &amp; Media</span>
+              <h3 class="toolkit-group-title">Design Tools</h3>
+            </div>
+            <span class="toolkit-count">03 Tools</span>
+          </div>
+
+          <div class="tools-grid tools-grid--design">
+            {% for tool in toolkit.design %}
+            <article class="tool-card">
+              <div class="tool-logo" aria-hidden="true">
+                {% if tool.slug == "figma" %}
+                <!-- Official Figma Logo Mark -->
+                <svg viewBox="0 0 38 57" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M19 28.5C19 23.2533 23.2533 19 28.5 19C33.7467 19 38 23.2533 38 28.5C38 33.7467 33.7467 38 28.5 38C23.2533 38 19 33.7467 19 28.5Z" fill="#1ABCFE"/>
+                  <path d="M0 47.5C0 42.2533 4.25329 38 9.5 38H19V47.5C19 52.7467 14.7467 57 9.5 57C4.25329 57 0 52.7467 0 47.5Z" fill="#0ACF83"/>
+                  <path d="M19 0V19H28.5C33.7467 19 38 14.7467 38 9.5C38 4.25329 33.7467 0 28.5 0H19Z" fill="#FF7262"/>
+                  <path d="M0 9.5C0 14.7467 4.25329 19 9.5 19H19V0H9.5C4.25329 0 0 4.25329 0 9.5Z" fill="#F24E1E"/>
+                  <path d="M0 28.5C0 33.7467 4.25329 38 9.5 38H19V19H9.5C4.25329 19 0 23.2533 0 28.5Z" fill="#A259FF"/>
+                </svg>
+                {% elif tool.slug == "photoshop" %}
+                <!-- Official Adobe Photoshop Badge -->
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="48" height="48" rx="9" fill="#001E36"/>
+                  <rect x="2" y="2" width="44" height="44" rx="7" stroke="#31A8FF" stroke-width="1.5" stroke-opacity="0.35"/>
+                  <path d="M12.5 33.5V14.5H19.6C23.5 14.5 26.1 16.7 26.1 20.5C26.1 24.4 23.4 26.6 19.3 26.6H16.2V33.5H12.5ZM16.2 23.5H19.1C21.2 23.5 22.3 22.4 22.3 20.5C22.3 18.6 21.1 17.6 19.1 17.6H16.2V23.5Z" fill="#31A8FF"/>
+                  <path d="M32.4 33.9C29.4 33.9 27.6 32.7 27.2 30.6L30.4 30C30.7 31 31.4 31.4 32.5 31.4C33.6 31.4 34.2 30.9 34.2 30.2C34.2 29.5 33.7 29.1 32.4 28.8L30.8 28.4C28.6 27.8 27.5 26.6 27.5 24.7C27.5 22.2 29.5 20.5 32.5 20.5C35.2 20.5 37 21.8 37.3 23.8L34.2 24.4C34 23.5 33.4 23 32.4 23C31.5 23 30.9 23.5 30.9 24.2C30.9 24.8 31.4 25.2 32.6 25.5L34.3 25.9C36.6 26.5 37.7 27.6 37.7 29.6C37.7 32.2 35.6 33.9 32.4 33.9Z" fill="#31A8FF"/>
+                </svg>
+                {% else %}
+                <!-- Video Editing Studio Timeline / Clapper Badge -->
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="48" height="48" rx="9" fill="#172B4D"/>
+                  <rect x="9" y="12" width="30" height="17" rx="3" stroke="#A7D8F0" stroke-width="2"/>
+                  <polygon points="22,17 29,20.5 22,24" fill="#A7D8F0"/>
+                  <rect x="9" y="33" width="12" height="4" rx="2" fill="#5B89B5"/>
+                  <rect x="23" y="33" width="16" height="4" rx="2" fill="#A7D8F0"/>
+                  <line x1="20" y1="30" x2="20" y2="39" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                {% endif %}
+              </div>
+              <div class="tool-info">
+                <h4 class="tool-name">{{ tool.name }}</h4>
+                <span class="tool-role">{{ tool.role }}</span>
+                <p class="tool-desc">{{ tool.description }}</p>
+              </div>
+            </article>
+            {% endfor %}
+          </div>
+        </div>
+
+        <!-- Category 2: Development Tools -->
+        <div class="toolkit-panel reveal reveal-delay-1">
+          <div class="toolkit-group-header">
+            <div>
+              <span class="toolkit-group-kicker">Code &amp; Architecture</span>
+              <h3 class="toolkit-group-title">Development Tools</h3>
+            </div>
+            <span class="toolkit-count">04 Tools</span>
+          </div>
+
+          <div class="tools-grid tools-grid--dev">
+            {% for tool in toolkit.development %}
+            <article class="tool-card">
+              <div class="tool-logo" aria-hidden="true">
+                {% if tool.slug == "django" %}
+                <!-- Official Django Brand Mark -->
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="48" height="48" rx="9" fill="#092E20"/>
+                  <path d="M21.8 11.5H26.4V32.9C24 33.4 22.3 33.6 20.4 33.6C14.7 33.6 11.8 31 11.8 26.1C11.8 21.4 15 18.4 19.9 18.4C20.7 18.4 21.2 18.5 21.8 18.6V11.5ZM21.8 22.3C21.3 22.1 20.8 22 20.2 22C17.7 22 16.3 23.5 16.3 26.1C16.3 28.7 17.7 30 20.1 30C20.7 30 21.2 30 21.8 29.9V22.3Z" fill="#FFFFFF"/>
+                  <path d="M34.2 18.7V29.4C34.2 33.1 33.9 34.9 33.1 36.4C32.3 37.9 31.3 38.9 29.1 40L24.8 37.9C27 36.9 28 36 28.6 34.7C29.3 33.4 29.5 31.9 29.5 28V18.7H34.2ZM29.5 11.5H34.2V16.2H29.5V11.5Z" fill="#FFFFFF"/>
+                </svg>
+                {% elif tool.slug == "javascript" %}
+                <!-- Official JavaScript Mark -->
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="48" height="48" rx="9" fill="#F7DF1E"/>
+                  <path d="M26.6 35.8C27.5 37.3 28.7 38.4 30.8 38.4C32.6 38.4 33.7 37.5 33.7 36.2C33.7 34.7 32.5 34.2 30.5 33.3L29.4 32.8C26.2 31.4 24.1 29.7 24.1 26.1C24.1 22.8 26.6 20.3 30.5 20.3C33.3 20.3 35.3 21.3 36.7 23.8L33.3 26C32.6 24.7 31.8 24.2 30.5 24.2C29.2 24.2 28.4 25 28.4 26C28.4 27.3 29.2 27.8 31.1 28.6L32.2 29.1C35.9 30.7 38.1 32.3 38.1 36.1C38.1 40.1 35 42.3 30.8 42.3C26.7 42.3 24.1 40.3 22.8 37.8L26.6 35.8Z" fill="#172B4D"/>
+                  <path d="M12.2 36.2C12.9 37.4 13.6 38.4 15.1 38.4C16.6 38.4 17.5 37.8 17.5 35.4V20.6H21.9V35.5C21.9 40 19.3 42.1 15.4 42.1C11.9 42.1 9.9 40.3 8.8 38.1L12.2 36.2Z" fill="#172B4D"/>
+                </svg>
+                {% elif tool.slug == "html" %}
+                <!-- Official HTML5 Shield Mark -->
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M8 6L10.9 38.7L24 42.4L37.1 38.7L40 6H8Z" fill="#E44D26"/>
+                  <path d="M24 39.6L34.6 36.7L37.1 8.7H24V39.6Z" fill="#F16529"/>
+                  <path d="M24 20.7H18.7L18.3 16.6H24V12.6H14L14.1 13.7L15.1 24.7H24V20.7ZM24 31.1L23.9 31.1L19.5 29.9L19.2 26.8H15.2L15.8 33.1L23.9 35.3L24 35.3V31.1Z" fill="#EBEBEB"/>
+                  <path d="M24 20.7V24.7H28.9L28.4 29.9L24 31.1V35.3L32.1 33.1L32.2 32.4L33.1 21.8L33.2 20.7H24ZM24 12.6V16.6H33.5L33.6 15.7L33.8 13.7L33.9 12.6H24Z" fill="#FFFFFF"/>
+                </svg>
+                {% else %}
+                <!-- Official CSS3 Shield Mark -->
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M8 6L10.9 38.7L24 42.4L37.1 38.7L40 6H8Z" fill="#1572B6"/>
+                  <path d="M24 39.6L34.6 36.7L37.1 8.7H24V39.6Z" fill="#33A9DC"/>
+                  <path d="M24 20.3H29.4L29.8 16.2H24V12.2H34.2L34.1 13.3L33.1 24.3H24V20.3Z" fill="#FFFFFF"/>
+                  <path d="M24 31.1L24 31.1L19.5 29.9L19.2 26.7H15.2L15.8 33L24 35.3L24 35.3V31.1Z" fill="#EBEBEB"/>
+                  <path d="M29 24.1L28.5 29.9L24 31.1V35.3L32.2 33L32.3 32.3L33 24.1H29Z" fill="#FFFFFF"/>
+                  <path d="M24 12.2V16.2H14.2L14.1 15.3L13.9 13.3L13.8 12.2H24ZM24 20.3V24.3H19.5L19.4 23.4L19.2 21.4L19.1 20.3H24Z" fill="#EBEBEB"/>
+                </svg>
+                {% endif %}
+              </div>
+              <div class="tool-info">
+                <h4 class="tool-name">{{ tool.name }}</h4>
+                <span class="tool-role">{{ tool.role }}</span>
+                <p class="tool-desc">{{ tool.description }}</p>
+              </div>
+            </article>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT SECTION ==================== -->
+  <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-header section-header--split reveal">
+        <div>
+          <div class="section-header-top">
+            <span class="section-index">06</span>
+            <span class="section-kicker">Get In Touch</span>
+          </div>
+          <h2 class="section-title" id="contact-heading">Let&rsquo;s Connect</h2>
+          <div class="section-rule" aria-hidden="true"></div>
+        </div>
+        <p class="section-intro">
+          Have a question, project idea, or just want to say hello? Reach out directly or send a message using the form below.
+        </p>
+      </div>
+
+      <div class="contact-layout">
+        <!-- Midnight Editorial Contact Details Panel -->
+        <aside class="contact-info-panel reveal">
+          <div class="contact-panel-glow" aria-hidden="true"></div>
+          <h3 class="contact-panel-title">Direct Contact</h3>
+          <p class="contact-panel-lead">
+            Always happy to connect with fellow students, mentors, and collaborators.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-detail-card">
+              <a href="tel:{{ owner.phone }}" class="contact-detail-link">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M22 16.92V19.92C22 20.47 21.56 20.93 21.01 20.97C20.57 21 20.24 21.02 20 21.02C10.61 21.02 3 13.41 3 4.02C3 3.78 3.01 3.45 3.05 3.01C3.09 2.46 3.55 2.02 4.1 2.02H7.1C7.59 2.02 8.01 2.38 8.08 2.86C8.15 3.39 8.29 3.91 8.5 4.4C8.64 4.74 8.56 5.13 8.29 5.39L6.92 6.76C8.35 9.29 10.73 11.67 13.26 13.1L14.63 11.73C14.89 11.46 15.28 11.38 15.62 11.52C16.11 11.73 16.63 11.87 17.16 11.94C17.64 12.01 18 12.43 18 12.92V15.92" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span class="contact-detail-text">
+                  <span class="contact-detail-label">Phone Number</span>
+                  <span class="contact-detail-value">{{ owner.phone }}</span>
+                </span>
+              </a>
+              <button type="button" class="copy-btn" data-copy="{{ owner.phone }}" aria-label="Copy phone number">Copy</button>
+            </div>
+
+            <div class="contact-detail-card">
+              <a href="mailto:{{ owner.email }}" class="contact-detail-link">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.75"/>
+                    <path d="M4 7L12 13L20 7" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span class="contact-detail-text">
+                  <span class="contact-detail-label">Email Address</span>
+                  <span class="contact-detail-value">{{ owner.email }}</span>
+                </span>
+              </a>
+              <button type="button" class="copy-btn" data-copy="{{ owner.email }}" aria-label="Copy email address">Copy</button>
+            </div>
+          </div>
+
+          <div class="contact-availability">
+            <span class="availability-dot" aria-hidden="true"></span>
+            <span>Open to student collaborations, learning opportunities, and creative projects.</span>
+          </div>
+        </aside>
+
+        <!-- Django Contact Form Column -->
+        <div class="contact-form-card reveal reveal-delay-1">
+          <!-- Server-rendered Django messages & AJAX status container -->
+          <div id="formAlertContainer" aria-live="polite">
+            {% if messages %}
+              {% for message in messages %}
+              <div class="form-alert form-alert--{{ message.tags|default:'info' }}" role="alert">
+                {{ message }}
+              </div>
+              {% endfor %}
+            {% endif %}
+          </div>
+
+          <form method="post" action="{% url 'portfolio:home' %}#contact" class="contact-form" id="contactForm" novalidate>
+            {% csrf_token %}
+
+            <div class="form-row">
+              <div class="form-group{% if form.name.errors %} has-error{% endif %}" data-field="name">
+                <label for="id_name" class="form-label">Full Name</label>
+                {{ form.name }}
+                <p class="field-error" id="error_name">
+                  {% if form.name.errors %}{{ form.name.errors.0 }}{% endif %}
+                </p>
+              </div>
+
+              <div class="form-group{% if form.email.errors %} has-error{% endif %}" data-field="email">
+                <label for="id_email" class="form-label">Email Address</label>
+                {{ form.email }}
+                <p class="field-error" id="error_email">
+                  {% if form.email.errors %}{{ form.email.errors.0 }}{% endif %}
+                </p>
+              </div>
+            </div>
+
+            <div class="form-group{% if form.subject.errors %} has-error{% endif %}" data-field="subject">
+              <label for="id_subject" class="form-label">Subject</label>
+              {{ form.subject }}
+              <p class="field-error" id="error_subject">
+                {% if form.subject.errors %}{{ form.subject.errors.0 }}{% endif %}
+              </p>
+            </div>
+
+            <div class="form-group{% if form.message.errors %} has-error{% endif %}" data-field="message">
+              <label for="id_message" class="form-label">Message</label>
+              {{ form.message }}
+              <p class="field-error" id="error_message">
+                {% if form.message.errors %}{{ form.message.errors.0 }}{% endif %}
+              </p>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                <span class="btn-label">Send Message</span>
+                <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M3 10L17 3L13.5 17L10 11.5L3 10Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <span class="form-note">Protected by Django CSRF &amp; backend validation.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="brand-monogram brand-monogram--light">{{ owner.initials }}</span>
+        <div>
+          <p class="footer-name">{{ owner.name }}</p>
+          <p class="footer-tagline">Student Portfolio &middot; Crafted with Python &amp; Django</p>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#work">Work</a>
+        <a href="#toolkit">Toolkit</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+
+    <div class="footer-meta">
+      <p>&copy; {% now "Y" %} {{ owner.name }}. All rights reserved.</p>
+      <a href="#top" class="back-to-top" aria-label="Back to top">
+        Back to Top
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M8 12.5V3.5M8 3.5L4 7.5M8 3.5L12 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</footer>
+{% endblock %}

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Watching Movies editorial illustration">
+  <defs>
+    <linearGradient id="bg-mv" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172B4D"/>
+      <stop offset="60%" stop-color="#223E6B"/>
+      <stop offset="100%" stop-color="#345A8A"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#A7D8F0" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#A7D8F0" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="screen-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EBF6FD"/>
+      <stop offset="100%" stop-color="#A7D8F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-mv)"/>
+  <!-- Subtle cinema ambient grid -->
+  <circle cx="570" cy="285" r="210" fill="#A7D8F0" fill-opacity="0.07"/>
+  <!-- Projector light beam -->
+  <polygon points="275,285 695,115 695,455" fill="url(#beam)"/>
+  <!-- Floating cinema screen frame -->
+  <rect x="435" y="155" width="255" height="260" rx="8" fill="#10203A" stroke="#5B89B5" stroke-width="2"/>
+  <rect x="453" y="175" width="219" height="145" rx="4" fill="url(#screen-glow)"/>
+  <!-- Minimalist widescreen horizon inside screen -->
+  <path d="M453 282 L515 245 L568 272 L620 232 L672 268 L672 320 L453 320 Z" fill="#5B89B5" fill-opacity="0.45"/>
+  <circle cx="628" cy="208" r="14" fill="#FFFFFF" fill-opacity="0.9"/>
+  <!-- Play indicator & timeline bar -->
+  <circle cx="562" cy="248" r="24" fill="#172B4D" fill-opacity="0.82"/>
+  <polygon points="555,237 575,248 555,259" fill="#FFFFFF"/>
+  <rect x="453" y="344" width="219" height="6" rx="3" fill="#2A4A77"/>
+  <rect x="453" y="344" width="128" height="6" rx="3" fill="#A7D8F0"/>
+  <circle cx="581" cy="347" r="6" fill="#FFFFFF"/>
+  <rect x="453" y="368" width="110" height="8" rx="4" fill="#5B89B5" fill-opacity="0.5"/>
+  <rect x="453" y="384" width="70" height="6" rx="3" fill="#5B89B5" fill-opacity="0.3"/>
+  <!-- Classic minimalist film projector & clapper silhouette on left -->
+  <g transform="translate(120 225)">
+    <!-- Reels -->
+    <circle cx="48" cy="28" r="42" fill="#23416E" stroke="#A7D8F0" stroke-width="3"/>
+    <circle cx="48" cy="28" r="12" fill="#172B4D" stroke="#A7D8F0" stroke-width="2"/>
+    <circle cx="132" cy="36" r="34" fill="#23416E" stroke="#A7D8F0" stroke-width="3"/>
+    <circle cx="132" cy="36" r="10" fill="#172B4D" stroke="#A7D8F0" stroke-width="2"/>
+    <!-- Body -->
+    <rect x="24" y="64" width="136" height="88" rx="10" fill="#5B89B5"/>
+    <rect x="40" y="80" width="66" height="56" rx="5" fill="#172B4D" fill-opacity="0.55"/>
+    <!-- Lens -->
+    <path d="M160 88 L196 74 L196 142 L160 128 Z" fill="#A7D8F0"/>
+    <!-- Tripod legs -->
+    <line x1="60" y1="152" x2="22" y2="265" stroke="#A7D8F0" stroke-width="5" stroke-linecap="round" stroke-opacity="0.6"/>
+    <line x1="124" y1="152" x2="162" y2="265" stroke="#A7D8F0" stroke-width="5" stroke-linecap="round" stroke-opacity="0.6"/>
+  </g>
+</svg>
